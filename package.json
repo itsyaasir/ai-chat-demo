@@ -1,0 +1,32 @@
+{
+  "name": "ai-chat-demo",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "node --run dev:api & node --run dev:web",
+    "dev:api": "node --env-file-if-exists=.env --watch src/server/index.ts",
+    "dev:web": "vite",
+    "ask": "node --env-file-if-exists=.env scripts/ask.ts",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "4.0.87",
+    "@ai-sdk/openai-compatible": "3.0.77",
+    "@ai-sdk/vue": "4.0.150",
+    "@hono/node-server": "^1.19.6",
+    "ai": "7.0.150",
+    "hono": "^4.13.13",
+    "vue": "^3.5.27",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@vitejs/plugin-vue": "^6.0.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.4",
+    "vue-tsc": "^3.3.13"
+  }
+}
